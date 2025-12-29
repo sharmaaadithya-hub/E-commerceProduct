@@ -1,0 +1,120 @@
+@use 'variable' as *;
+@use 'mixin' as *;
+.card {
+  display: flex;
+  gap: 106px;
+  margin-top: 115px;
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: 71.6px;
+  }
+  &__Bigimg {
+    aspect-ratio: 489/547;
+    border-radius: 5px;
+  }
+  &__imgList {
+    display: flex;
+    gap: 35.56px;
+  }
+
+  &__right {
+    max-width: 574px;
+    width: 100%;
+    text-align: start;
+  }
+
+  &__rightSubhead {
+    font-family: $font-family1;
+    @include typography($size: 12px, $weight: 500, $style: Regular);
+    line-height: 24px;
+    text-transform: uppercase;
+    color: $primary-color;
+  }
+
+  &__rightHead {
+    font-family: $font-family2;
+    @include typography($size: 50px, $weight: 700, $style: Regular);
+    line-height: 95%;
+    text-transform: capitalize;
+    color: #000000;
+  }
+
+  &__rightPara {
+    font-family: $font-family1;
+    @include typography($size: 146x, $weight: 400, $style: Regular);
+    line-height: 30px;
+    text-transform: capitalize;
+    color: #6b6b6b;
+  }
+
+  &__rightContent {
+    display: flex;
+    margin-top: 50px;
+    gap: 25px;
+  }
+  &__rightContentData h2 {
+    font-family: $font-family2;
+    @include typography($size: 36px, $weight: 700, $style: Bold);
+    line-height: 30px;
+    text-transform: capitalize;
+  }
+
+  &__rightContentData p {
+    font-family:$font-family1;
+    @include typography($size: 16px, $weight: 700, $style: Regular);
+    line-height: 26px;
+    text-transform: capitalize;
+    color: #6b6b6b;
+    margin-top: 17px;
+  }
+
+  &__rightContentBtn {
+    max-width: 62px;
+    width: 100%;
+    height: 32px;
+    background-color: #faefe6;
+  }
+
+  &__rightContentBtn p {
+    text-align: center;
+    font-family: $font-family1;
+    @include typography($size: 16px, $weight: 700, $style: Regular);
+    line-height: 26px;
+    text-transform: capitalize;
+    color: $primary-color;
+  }
+  &__rightBottomContentSigns {
+    max-width: 120px;
+    width: 100%;
+    background-color: #f7f8fd;
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+  }
+  &__rightBottomContentSigns {
+    color: $primary-color;
+    @include typography($size: 30px, $weight: 400, $style: Regular);
+  }
+  &__rightBottomContentSigns p {
+    font-weight: bold;
+    color: #000000;
+  }
+  &__rightBottomContent {
+    margin-top: 59px;
+    display: flex;
+    gap: 25px;
+  }
+
+  &__rightBottomButton {
+    background: $primary-color;
+    color: #f7f8fd;
+    border: none;
+    border-radius: 3px;
+    padding: 17px 87px 11px 81px;
+    font-family:$font-family1;
+    @include typography($size: 13px, $weight: 700, $style: Regular);
+    line-height: 26px;
+  }
+}

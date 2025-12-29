@@ -1,0 +1,37 @@
+@use 'variable' as *;
+@use 'mixin' as *;
+.navBar {
+  max-width: 1170px;
+  width: 100%;
+  height: 64px;
+  margin: auto;
+
+  &__Container {
+   @include alignment;
+    max-width: 1170px;
+    width: 100%;
+    margin: 14px auto;
+    border-bottom: 2px solid rgba(209, 201, 201, 0.534);
+  }
+
+  &__ul {
+     @include alignment;
+    gap: 25px;
+    margin-right: 40px;
+    color: #6b6b6b;
+  }
+  &__li {
+    list-style: none;
+    font-family: $font-family1;
+    @include typography($size:14px,$weight:500,$style:Regular);
+    line-height: 24px;
+  }
+  &__Icons {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+  }
+  &__Icons2 {
+    border-radius: 51%;
+  }
+}

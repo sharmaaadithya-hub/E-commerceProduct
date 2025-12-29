@@ -1,0 +1,11 @@
+@mixin alignment {
+ display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@mixin typography($size:16px,$weight:400,$style:Regular){
+font-weight: $weight;
+  font-style: $style;
+  font-size: $size;
+}
